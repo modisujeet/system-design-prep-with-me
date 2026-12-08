@@ -4,7 +4,7 @@
 
 ## Phase 1: LLD
 
-- [ ] Day 1: OOP pillars
+- [x] Day 1: OOP pillars
 - [ ] Day 2: Class relationships, UML
 - [ ] Day 3: SOLID: SRP, OCP
 - [ ] Day 4: SOLID: LSP, ISP, DIP
