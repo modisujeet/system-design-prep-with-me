@@ -5,6 +5,14 @@
 - **Inheritance:** "is-a" reuse. Use sparingly because it couples classes.
 - **Polymorphism:** one call, behaviour depends on the actual object. Replaces long if/switch chains.
 
+Object oriented Programming
+    1. Class- A blueprint or template for creating objects
+    2. Object- An instance of a class.
+    3. Encapsulation- Protect data from direct acess.
+    4. Abtraction- Hide unnecessary Details.
+    5. Polymorphism- Allow the method to behave differently.
+    6. Inheritence- Reuses code from existing classes.  
+
 **Interview:** abstraction simplifies design, encapsulation protects state. An interface is only a contract; an abstract class can also share code and state.
 
 ## Exercise: payment system
